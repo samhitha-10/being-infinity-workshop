@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -7,8 +8,27 @@
     <link rel="stylesheet" href="index.css">
 </head>
 <body>
-    <h1> WELCOME TO BEING INFINITY </h1>
+    <center>
+        <div id="navbar">
+            <a href="/" target="_blank">Home In</a>
+            <a href="leetcode-stats.html" target="_blank">Leetcode Stats</a>
+            <a href="codeforces-stats.html" target="_blank">Codeforces Stats</a>
+            <a href="ask-gemini.html" target="_blank">Ask Gemini</a>
+            <a href="quip-posts.html" target="_blank">Quip Posts</a>
+        </div>
+
+        <div id="card">
+            <img src="john.png" alt="User img" id="img">
+            <h5 id="Uname">JOHN DOE</h5>
+            <p id="Ugender"><b>MALE</b></p>
+
+            <button onclick="toggleUser()">Toggle Button</button>
+            <br><br>
+
+            <button onclick="randomUser()">Random User</button>
+        </div>
+    </center>
+
     <script src="index.js"></script>
-    
 </body>
 </html>
